@@ -1,0 +1,10 @@
+<script>
+fetch('/api/rovers/')
+  .then(r => r.json())
+  .then(data => {
+      document.getElementById("info").innerText =
+          JSON.stringify(data, null, 2);
+  });
+</script>
+
+<pre id="info"></pre>
